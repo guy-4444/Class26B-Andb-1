@@ -23,6 +23,6 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "Class26B-Andb-1"
-include(":app")
+include(":cycling")
 include(":common")
 include(":running")
